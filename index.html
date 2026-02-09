@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Friendship</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #fff;
+      margin-top: 40px;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      margin: 10px;
+    }
+    #yes {
+      background: #2ecc71;
+      color: white;
+    }
+    #no {
+      background: #e74c3c;
+      color: white;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+<!-- TEDDY IMAGE (CHANGE IF YOU WANT) -->
+<img src="PASTE_TEDDY_IMAGE_LINK_HERE" width="160"><br><br>
+
+<!-- MAIN QUESTION -->
+<h2>sam_will_you_be_my_mahilamitra🥺</h2>
+
+<button id="yes" onclick="yesClick()">Yes</button>
+<button id="no" onclick="noClick()">No</button>
+
+<p id="text"></p>
+
+<script>
+let count = 0;
+
+/* NO BUTTON TEXTS – FILL YOUR OWN */
+let texts = [
+  "think_again_please",
+  "please",
+  "sam_please_yrr_8_month_ho_gye_kya_hm_sirf_dost_tk_nhi_bn_skte",
+"please_🥺",
+  "tu_janti_h_what_do_i_thnk_about_you",
+  "sam_😭_bhut_high_risk_pr_ye_sb_bol_rha_kya_pta_iske_baad_kabhi_dikhu_n"
+];
+
+function noClick() {
+  if (count < texts.length) {
+    document.getElementById("text").innerText = texts[count];
+    document.getElementById("no").style.left = Math.random()*300 + "px";
+    document.getElementById("no").style.top = Math.random()*300 + "px";
+    document.getElementById("yes").style.fontSize = (18 + count*4) + "px";
+    count++;
+  } else {
+    document.getElementById("text").innerText = "FINAL_RESPECT_LINE_HERE";
+    document.getElementById("no").disabled = true;
+  }
+}
+
+function yesClick() {
+  document.body.innerHTML = `
+    <h1>hehe_tq_and_sorry_itna_irritate_krme_ke_liye</h1>
+    <h2>don't_be_worry_reels_send_krta_runga</h2>
+    <img src="https://i.imgur.com/1X5zK9J.png" width="200">
+    <p><i>FINAL_PICKUP_LINE_HERE</i></p>
+  `;
+}
+</script>
+
+</body>
+</html>
